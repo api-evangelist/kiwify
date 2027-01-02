@@ -64,23 +64,189 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Kiwify is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by y-combinator) and added to the network as a stub for full-pipeline profiling.
+Kiwify (Kiwify Tecnologia e Serviços Ltda., CNPJ 36.149.947/0001-06) is a Brazilian platform for creating and selling online courses and digital products, offering a premium members area for hosting courses, checkout, and its own payment processor, KiwiPay. Its public REST API, served from public-api.kiwify.com with OAuth bearer tokens, lets sellers read account details, products and sales, issue refunds, view sales statistics and finances, request payouts, and receive webhook notifications.
 
-**Areas:** Company
+**Areas:** Company · Online Courses · Digital Products · Payments · E-commerce · Creator Economy · Brazil
 
 ## Kiwify on APIs.io
 
 Everything profiled for Kiwify is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/kiwify/](https://apis.io/providers/kiwify/)** — or go straight to one of the APIs or properties below.
+
+### APIs (18)
+
+- [Kiwify Account API](https://apis.io/apis/kiwify/kiwify-account-api/) — Account details, balance, limits, and PIX keys
+- [Kiwify Affiliados API](https://apis.io/apis/kiwify/kiwify-affiliados-api/) — The Affiliados API from Kiwify, for affiliados.
+- [Kiwify Autenticação API](https://apis.io/apis/kiwify/kiwify-autenticacao-api/) — The Autenticação API from Kiwify, for autenticação.
+- [Kiwify Boleto Payments API](https://apis.io/apis/kiwify/kiwify-boleto-payments-api/) — Pay boletos via API
+- [Kiwify Cash in Pix API](https://apis.io/apis/kiwify/kiwify-cash-in-pix-api/) — Refund PIX transactions
+- [Kiwify Cash out Pix API](https://apis.io/apis/kiwify/kiwify-cash-out-pix-api/) — Send money via PIX transfers
+- [Kiwify Conta API](https://apis.io/apis/kiwify/kiwify-conta-api/) — The Conta API from Kiwify, for conta.
+- [Kiwify Webhooks API](https://apis.io/apis/kiwify/kiwify-digital-account-webhooks-api/) — Manage webhook subscriptions to receive real-time event notifications from the API.
+- [Kiwify Eventos API](https://apis.io/apis/kiwify/kiwify-eventos-api/) — The Eventos API from Kiwify, for eventos.
+- [Kiwify Financeiro API](https://apis.io/apis/kiwify/kiwify-financeiro-api/) — The Financeiro API from Kiwify, for financeiro.
+- [Kiwify MED Incoming Infractions API](https://apis.io/apis/kiwify/kiwify-med-incoming-infractions-api/) — The MED Incoming Infractions API from Kiwify, for med incoming infractions.
+- [Kiwify MED Outgoing Disputes API](https://apis.io/apis/kiwify/kiwify-med-outgoing-disputes-api/) — The MED Outgoing Disputes API from Kiwify, for med outgoing disputes.
+- [Kiwify Parcelado API](https://apis.io/apis/kiwify/kiwify-parcelado-api/) — Planos do Parcelado Kiwify (scheduled installments) — somente leitura.
+- [Kiwify PIX QR Codes API](https://apis.io/apis/kiwify/kiwify-pix-qr-codes-api/) — PIX QR code generation for receiving payments
+- [Kiwify Produtos API](https://apis.io/apis/kiwify/kiwify-produtos-api/) — The Produtos API from Kiwify, for produtos.
+- [Kiwify Statement API](https://apis.io/apis/kiwify/kiwify-statement-api/) — Account statement and transaction history
+- [Kiwify Vendas API](https://apis.io/apis/kiwify/kiwify-vendas-api/) — The Vendas API from Kiwify, for vendas.
+- [Kiwify Webhooks API](https://apis.io/apis/kiwify/kiwify-webhooks-api/) — Manage webhook subscriptions to receive real-time event notifications from the API.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Kiwify Webhooks](https://apis.io/asyncapis/kiwify/kiwify-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Kiwify Agentic Access](https://apis.io/agentic-access/kiwify/kiwify-agentic-access/)
+
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [Affiliate](https://apis.io/schemas/kiwify/kiwify-affiliate/)
+- [CreateDynamicBrcodeRequest](https://apis.io/schemas/kiwify/kiwify-create-dynamic-brcode-request/)
+- [ExternalApiMedDispute](https://apis.io/schemas/kiwify/kiwify-external-api-med-dispute/)
+- [ExternalApiMedInfraction](https://apis.io/schemas/kiwify/kiwify-external-api-med-infraction/)
+- [ExternalApiTransactionDto](https://apis.io/schemas/kiwify/kiwify-external-api-transaction-dto/)
+- [GetDynamicQrcodeDetailsResponse](https://apis.io/schemas/kiwify/kiwify-get-dynamic-qrcode-details-response/)
+- [Product](https://apis.io/schemas/kiwify/kiwify-product/)
+- [SaleDetails](https://apis.io/schemas/kiwify/kiwify-sale-details/)
+- [ScheduledInstallmentDetails](https://apis.io/schemas/kiwify/kiwify-scheduled-installment-details/)
+- [TransferItemResponse](https://apis.io/schemas/kiwify/kiwify-transfer-item-response/)
+- [Webhook](https://apis.io/schemas/kiwify/kiwify-webhook/)
+- [WebhookRequest](https://apis.io/schemas/kiwify/kiwify-webhook-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Kiwify Context](https://apis.io/jsonld/kiwify/kiwify-context/)
+
+#### Overlays (2)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Kiwify Digital Account Overlay](https://apis.io/overlays/kiwify/kiwify-digital-account-overlay/)
+- [Kiwify Public Api Overlay](https://apis.io/overlays/kiwify/kiwify-public-api-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Kiwify API Rules](https://apis.io/rules/kiwify/kiwify-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Kiwify Authentication](https://apis.io/security/kiwify/kiwify-authentication/)
+- [Kiwify Domain Security](https://apis.io/security/kiwify/kiwify-domain-security/)
+- [Kiwify Vulnerability Disclosure](https://apis.io/security/kiwify/kiwify-vulnerability-disclosure/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Kiwify Scopes](https://apis.io/scopes/kiwify/kiwify-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Kiwify Plans Pricing](https://apis.io/plans/kiwify/kiwify-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Kiwify Rate Limits](https://apis.io/rate-limits/kiwify/kiwify-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://kiwify.com.br)
+- [Documentation](https://docs.kiwify.com.br/)
+- [API reference](https://docs.kiwify.com.br/api-reference/general)
+- [Sign up](https://dashboard.kiwify.com/signup?lang=pt&country=br)
+- [Security](https://kiwify.com.br/politica-de-privacidade/)
+- [Terms of service](https://kiwify.com.br/termos-de-uso)
+- [Privacy policy](https://kiwify.com.br/politica-de-privacidade)
+- [GitHub](https://github.com/kiwify)
+- [Status](https://status.kiwify.com.br/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/kiwify/](https://apis.io/providers/kiwify/).
+**Kin Score 58.4** — strong · rubric 0.47.0 · scored 2027-01-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 78.3 |
+| Contract quality | 73.4 |
+| Contract governance | 35.6 |
+| Operational transparency | 61.9 |
+| Developer ergonomics | 41.3 |
+| Access clarity | 44.7 |
+
+**Agent readiness 66.8** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+| Health API | na |
+| Credential Identity API | na |
+| OpenAPI Self Served | na |
+| Key Lifecycle API | na |
+| Webhook Operations | na |
+
+**Regulatory alignment 37.8** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/kiwify/](https://apis.io/providers/kiwify/).
 
 ## How this profile is made
 
